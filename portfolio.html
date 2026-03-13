@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Ekwe'Udo'M Ohabu'Enyi OkoroaforUgo – AI Automation Architect</title>
+  <style>
+    :root {
+      --bg: #13131a;
+      --primary: #25263a;
+      --accent: #6cfaff;
+      --text: #f3f3fa;
+      --muted: #67687d;
+      --card: #181825;
+      --radius: 12px;
+      --transition: 0.2s cubic-bezier(0.4,0,0.2,1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+      font-family: "Inter", system-ui, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    header {
+      width: 100%;
+      max-width: 620px;
+      margin-top: 56px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+    .avatar {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary), var(--accent) 130%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      box-shadow: 0 4px 32px #0005;
+    }
+    .avatar svg {
+      width: 80px;
+      height: 80px;
+      display: block;
+    }
+    h1 {
+      font-size: 2.1em;
+      margin: 0;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    h2 {
+      color: var(--accent);
+      font-size: 1.2em;
+      margin: 6px 0 0 0;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+    }
+    .tagline {
+      color: var(--muted);
+      font-size: 1em;
+      margin-top: 8px;
+      margin-bottom: 2px;
+      text-align: center;
+      max-width: 32em;
+      font-weight: 400;
+    }
+    main {
+      width: 100%;
+      max-width: 620px;
+      margin-top: 36px;
+    }
+    section {
+      margin-bottom: 44px;
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: 0 4px 32px #0002;
+      padding: 32px 32px 24px 32px;
+    }
+    .projects {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .project {
+      background: var(--primary);
+      border-radius: 8px;
+      padding: 18px 20px 14px 20px;
+      transition: box-shadow var(--transition);
+      box-shadow: 0 1px 12px #0002;
+      border-left: 3px solid var(--accent);
+    }
+    .project-title {
+      color: var(--accent);
+      font-size: 1.08em;
+      margin: 0 0 8px 0;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+    .project-desc {
+      color: var(--text);
+      margin: 0 0 10px 0;
+      font-size: 1em;
+      line-height: 1.5em;
+      font-weight: 400;
+    }
+    .project-meta {
+      color: var(--muted);
+      font-size: 0.93em;
+      margin-top: 0;
+      display: flex;
+      gap: 1em;
+    }
+    .form-title {
+      font-size: 1.1em;
+      font-weight: 600;
+      letter-spacing: 0.07em;
+      color: var(--accent);
+      margin-bottom: 18px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+    input, textarea, button {
+      font-family: inherit;
+      font-size: 1em;
+    }
+    input, textarea {
+      border: none;
+      background: var(--primary);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 13px;
+      outline: none;
+      resize: none;
+      transition: box-shadow var(--transition);
+      box-shadow: 0 1px 4px #0003;
+    }
+    input:focus, textarea:focus {
+      box-shadow: 0 0 0 2px var(--accent);
+    }
+    button {
+      align-self: flex-end;
+      background: linear-gradient(90deg, var(--accent), #03e2c4 90%);
+      color: #141618;
+      padding: 13px 40px;
+      border-radius: 8px;
+      border: none;
+      font-weight: 700;
+      box-shadow: 0 3px 14px #00f5ec33;
+      cursor: pointer;
+      letter-spacing: 0.08em;
+      transition: background var(--transition), box-shadow var(--transition);
+    }
+    button:active {
+      box-shadow: 0 1px 2px #00f5ec33;
+    }
+    .thanks {
+      color: var(--accent);
+      font-size: 1em;
+      margin-top: 8px;
+      text-align: right;
+      min-height: 24px;
+      letter-spacing: 0.02em;
+    }
+    @media (max-width: 700px) {
+      header, main { max-width: 97vw; }
+      section { padding-left: 10vw; padding-right: 10vw; }
+    }
+    @media (max-width: 465px) {
+      section { padding: 18px 7vw 12px 7vw; }
+      header { margin-top: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="avatar">
+      <!-- Minimalist AI/Automation Architect SVG Icon -->
+      <svg viewBox="0 0 80 80" fill="none">
+        <circle cx="40" cy="40" r="36" stroke="#6cfaff" stroke-width="2" fill="#181825"/>
+        <rect x="23" y="29" width="34" height="22" rx="6" stroke="#353758" stroke-width="3" fill="#25263a"/>
+        <rect x="30" y="36" width="20" height="8" rx="3" fill="#6cfaff" fill-opacity="0.15"/>
+        <circle cx="40" cy="40" r="5" fill="#6cfaff"/>
+      </svg>
+    </div>
+    <h1>Ekwe'Udo'M Ohabu'Enyi OkoroaforUgo</h1>
+    <h2>AI Automation Architect</h2>
+    <div class="tagline">
+      Accelerating enterprise evolution through elite AI & automation architecture. Minimal friction. Maximum ROI. Purpose-built, transformative solutions.
+    </div>
+  </header>
+  <main>
+    <section>
+      <div style="font-weight:700; color:var(--text); font-size:1.08em; margin-bottom:12px;">
+        Active Projects
+      </div>
+      <div class="projects">
+        <div class="project">
+          <div class="project-title">NexOps: Automated Business Process Orchestration</div>
+          <div class="project-desc">
+            End-to-end workflow automation for modern enterprises. Multi-agent AI pipeline for document handling, approvals, and cross-system action—radically reducing manual effort and cycle time.
+          </div>
+          <div class="project-meta">
+            <span>Stack: Python, LangChain, OpenAI, Azure Logic Apps</span>
+            <span>Role: Solution Architect</span>
+          </div>
+        </div>
+        <div class="project">
+          <div class="project-title">InsightQ: AI-Driven Market Intelligence</div>
+          <div class="project-desc">
+            Automated data aggregation and report generation leveraging custom LLM agents for real-time, hyper-personalized insights. From unstructured web data to C-level dashboards.
+          </div>
+          <div class="project-meta">
+            <span>Stack: Node.js, Pinecone, Hugging Face</span>
+            <span>Role: Architect & Lead Developer</span>
+          </div>
+        </div>
+        <div class="project">
+          <div class="project-title">OpsGuard: Autonomous Compliance Monitoring</div>
+          <div class="project-desc">
+            AI system continuously auditing data and workflows for policy conformance and risk. Adaptive alerting and explainable recommendations drive defensible, scalable compliance.
+          </div>
+          <div class="project-meta">
+            <span>Stack: Python, FastAPI, Elasticsearch</span>
+            <span>Role: Architect</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="form-title">Contact Ekwe'Udo'M</div>
+      <form id="contact-form" autocomplete="off" novalidate>
+        <input type="text" id="name" name="name" placeholder="Your name" required />
+        <input type="email" id="email" name="email" placeholder="your@email.com" required />
+        <textarea id="message" name="message" rows="4" placeholder="Your message (project, consult, opportunity…)" required></textarea>
+        <button type="submit">Send Message</button>
+        <div class="thanks" id="thanks"></div>
+      </form>
+    </section>
+  </main>
+  <script>
+    // Simple AJAX-less contact form, outputs thank you on submit
+    document.getElementById('contact-form').onsubmit = function(e) {
+      e.preventDefault();
+      var name = document.getElementById('name').value.trim();
+      var email = document.getElementById('email').value.trim();
+      var message = document.getElementById('message').value.trim();
+      var thanks = document.getElementById('thanks');
+      if(!name || !email || !message) {
+        thanks.textContent = "Please fill in all fields.";
+        return;
+      }
+      // Simulate send (you can connect to endpoint here)
+      thanks.textContent = "Thank you for reaching out, " + name.split(' ')[0] + ". Your message has been received.";
+      document.getElementById('contact-form').reset();
+      setTimeout(function(){ thanks.textContent = ""; }, 6000);
+    }
+  </script>
+</body>
+</html>
